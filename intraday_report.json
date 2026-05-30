@@ -1,0 +1,27 @@
+{
+  "ticker": "GGAL",
+  "timestamp": "2026-05-30T16:38:21.314283",
+  "micro_regimen": {
+    "mediana_15m": 1.749845091275866,
+    "mediana_30m": 2.32360388776198,
+    "mediana_45m": 2.4913817310706277,
+    "mediana_60m": 2.7373760327951406
+  },
+  "regimen_actual": {
+    "amplitud_hoy": 1.3541235631587913,
+    "estado": "MOMIA (Fase Contractiva P25-)",
+    "p25": 2.1523431995298954,
+    "p50": 2.7373760327951406,
+    "p75": 3.7152842490355336
+  },
+  "targets_expansion": {
+    "tp1_probable_p50": 1.5524946704749167,
+    "tp2_extremo_p75": 2.754655264216307,
+    "tendencia_targets": 1.5274578495647309,
+    "momentum": "CRECIENDO"
+  },
+  "impacto_tamaño_caja": {
+    "correlacion": 0.6467466781809766,
+    "interpretacion": "Fuerte"
+  }
+}
